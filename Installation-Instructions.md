@@ -15,8 +15,11 @@
 I was told this worked but haven't tested it
 
 `brew install sfml
+
 make
+
 cd bin
+
 ./stardraft`
 
 With clang11 compiler

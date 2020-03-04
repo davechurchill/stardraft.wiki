@@ -21,6 +21,8 @@ I was told this worked but haven't tested it myself
 
 With clang11 compiler, macOS Catalina Version 10.15.3
 
+Older versions of clang/g++ on mac do not have `<filesystem>` support so you're gonna have a bad time
+
 **Windows Instructions:**
 
 1. Download and install Microsoft Visual Studio 2019

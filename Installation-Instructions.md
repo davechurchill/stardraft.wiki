@@ -27,9 +27,9 @@ I've literally never used a mac, so good luck
     * Choose Properties
     * Select 'VC++ Directories' on the left
     * Under `Include Directories` on the right, select the dropdown menu and click 'edit'
-    * Replace `$(SFML_DIR)\include' with `YOURSFMLDIR\include` and click OK
+    * Replace `$(SFML_DIR)\include` with `YOURSFMLDIR\include` and click OK
     * Under `Library Directories` on the right, select the dropdown menu and click 'edit'
-    * Replace '$(SFML_DIR)\lib' with `YOURSFMLDIR\lib` and click OK
+    * Replace `$(SFML_DIR)\lib` with `YOURSFMLDIR\lib` and click OK
 8. Add the SFML .dll file directory to your `Path` environment variable
     * Click Start Menu
     * Type `env` and click `Edit the environment variables for your account`

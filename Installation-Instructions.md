@@ -12,14 +12,14 @@
 
 **Mac Instructions**
 
-I was told this worked but haven't tested it
+I was told this worked but haven't tested it myself
 1. `brew install sfml`
 2. `cd stardraft`
 3. `make`
 4. `cd bin`
 5. `./stardraft`
 
-With clang11 compiler, macOS Cataline Version 10.15.3
+With clang11 compiler, macOS Catalina Version 10.15.3
 
 **Windows Instructions:**
 

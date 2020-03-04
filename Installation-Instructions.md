@@ -13,14 +13,11 @@
 **Mac Instructions**
 
 I was told this worked but haven't tested it
-
-`brew install sfml
-
-make
-
-cd bin
-
-./stardraft`
+1. `brew install sfml`
+2. `cd stardraft`
+3. `make`
+4. `cd bin`
+5. `./stardraft`
 
 With clang11 compiler
 

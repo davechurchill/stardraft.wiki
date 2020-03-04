@@ -35,6 +35,7 @@
 9. In Visual Studio, select `Debug` or `Release`, then right click `StarDraft` project and click `Build`. Debug mode is useful for debugging, but is much slower than Release mode
 10. If everything was successful, no errors should pop up
 11. To compile and run in one click, click `Local Windows Debugger` at the top of VS
+12. Extract the maps zip file into the `bin` directory to see all of the maps
 
 Common Windows Errors:
 

@@ -1,6 +1,4 @@
-Welcome to StarDraft!
-
-Linux Instructions:
+**Linux Instructions:**
 
 0. Install g++ / sfml on your system
 1. Clone this repo or download the zip file and extract it
@@ -10,7 +8,7 @@ Linux Instructions:
 5. Change directory to the bin folder `cd bin`
 6. Run the StarDraft GUI program by typing `./stardraft`
 
-Windows Instructions:
+**Windows Instructions:**
 
 1. Download and install Microsoft Visual Studio 2019
 2. Download the 32-bit version of SFML
@@ -27,22 +25,17 @@ Windows Instructions:
     * Under 'Library Directories' on the right, select the dropdown menu and click 'edit'
     * Replace '$(SFML_DIR)\lib' with `YOURSFMLDIR\lib` and click OK
 8. You now need to tell Windows where to find the SFML .dll files by adding them to your 'Path' environment variable
-  * Click Start Menu
-  * Type `env` and click `Edit the environment variables for your account`
-  * Click the `Path` Variable and click `Edit`
-  * Click `New` on the right-hand side
-  * Type `YOURSFMLDIR\bin` (if you are doing this on a lab machine)
-  * Click `Ok` to exit
-9. In Visual Studio, select `Debug` or `Release`, then right click `StarDraft` project and click `Build`
-    Debug mode is useful for debugging, but is much slower than Release mode
-
-12. If everything was successful, no errors should pop up
-
-13. To compile and run in one click, click "Local Windows Debugger" at the top of VS
+    * Click Start Menu
+    * Type `env` and click `Edit the environment variables for your account`
+    * Click the `Path` Variable and click `Edit`
+    * Click `New` on the right-hand side
+    * Type `YOURSFMLDIR\bin` (if you are doing this on a lab machine)
+    * Click `Ok` to exit
+9. In Visual Studio, select `Debug` or `Release`, then right click `StarDraft` project and click `Build`. Debug mode is useful for debugging, but is much slower than Release mode
+10. If everything was successful, no errors should pop up
+11. To compile and run in one click, click `Local Windows Debugger` at the top of VS
 
 Common Windows Errors:
 
-- If it says SFML\Graphics.hpp not found, you didn't do steps 4 (or 9 if in lab) correctly
-- If it says DLL not found, you didn't do step 10 correctly
-- If it says couldn't find Windows SDK version:
-  Go to SFMLGame Properties > General > Windows SDK Version > Dropdown > Select what shows up
+- If it says SFML\Graphics.hpp not found, you didn't do step 7 correctly
+- If it says DLL not found, you didn't do step 8 correctly

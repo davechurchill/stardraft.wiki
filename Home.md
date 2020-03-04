@@ -22,7 +22,7 @@
     * Select 'VC++ Directories' on the left
     * Under `Include Directories` on the right, select the dropdown menu and click 'edit'
     * Replace `$(SFML_DIR)\include' with `YOURSFMLDIR\include` and click OK
-    * Under 'Library Directories' on the right, select the dropdown menu and click 'edit'
+    * Under `Library Directories` on the right, select the dropdown menu and click 'edit'
     * Replace '$(SFML_DIR)\lib' with `YOURSFMLDIR\lib` and click OK
 8. You now need to tell Windows where to find the SFML .dll files by adding them to your 'Path' environment variable
     * Click Start Menu
@@ -37,5 +37,5 @@
 
 Common Windows Errors:
 
-- If it says SFML\Graphics.hpp not found, you didn't do step 7 correctly
-- If it says DLL not found, you didn't do step 8 correctly
+- If it says `SFML\Graphics.hpp not found`, you didn't do step 7 correctly
+- If it says `DLL not found`, you didn't do step 8 correctly

@@ -29,7 +29,7 @@
     * Type `env` and click `Edit the environment variables for your account`
     * Click the `Path` Variable and click `Edit`
     * Click `New` on the right-hand side
-    * Type `YOURSFMLDIR\bin` (if you are doing this on a lab machine)
+    * Type `YOURSFMLDIR\bin` 
     * Click `Ok` to exit
 9. In Visual Studio, select `Debug` or `Release`, then right click `StarDraft` project and click `Build`. Debug mode is useful for debugging, but is much slower than Release mode
 10. If everything was successful, no errors should pop up

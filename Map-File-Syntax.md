@@ -6,7 +6,7 @@ The first line of the file is `width height` specifying the build-tile width and
 
 The second line is `n x1 y1 x2 y2 ... xn yn` specifying the `n` start locations of the map
 
-The next `height` lines of the file specify each build tile row of the map in ASCII, with the following syntax:
+The next `height` lines of the file specify each build tile row of the map in ASCII - syntax:
 * `U` - unwalkable tile
 * `W` - walkable tile, but not buildable
 * `B` - buildable tile, implies walkable

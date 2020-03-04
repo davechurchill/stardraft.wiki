@@ -19,7 +19,7 @@ I was told this worked but haven't tested it
 4. `cd bin`
 5. `./stardraft`
 
-With clang11 compiler
+With clang11 compiler, macOS Cataline Version 10.15.3
 
 **Windows Instructions:**
 

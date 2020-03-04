@@ -1,3 +1,5 @@
+Sample Map File: [Destination](https://github.com/davechurchill/stardraft/blob/master/bin/maps/(2)Destination.scx.txt)
+
 The map files are specified in an ASCII text file with the following format:
 
 The first line of the file is `width height` specifying the build-tile width and height of the map

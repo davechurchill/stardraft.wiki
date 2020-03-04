@@ -9,6 +9,10 @@
 5. Change directory to the bin folder `cd bin`
 6. Run the StarDraft GUI program by typing `./stardraft`
 
+**Mac Instructions**
+
+I've literally never used a mac, so good luck: https://www.sfml-dev.org/tutorials/2.5/start-osx.php
+
 **Windows Instructions:**
 
 1. Download and install Microsoft Visual Studio 2019

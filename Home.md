@@ -1,4 +1,5 @@
 [Installation Instructions](Installation-Instructions)
+[Map File Syntax](Map-File-Syntax)
 
 **Note**: Extract the included StarDraft_Maps.zip file inside the stardraft/bin directory
 

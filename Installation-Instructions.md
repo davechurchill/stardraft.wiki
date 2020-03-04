@@ -14,7 +14,7 @@
 I've literally never used a mac, so good luck
 1. https://www.sfml-dev.org/tutorials/2.5/start-osx.php
 
-Note: Apparently C++ <filesystem> isn't yet supported in g++ on mac unless you do some magic. oops
+Note: Apparently C++ `<filesystem>` isn't yet supported in g++ on mac unless you do some magic. oops
 
 **Windows Instructions:**
 

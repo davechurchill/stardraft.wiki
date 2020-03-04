@@ -1,6 +1,7 @@
 **Linux Instructions:**
 
-0. Install g++ / sfml on your system
+0. Install `g++` and `sfml` on your system
+    * ubuntu: `sudo apt-get install g++ libsfml-dev`
 1. Clone this repo or download the zip file and extract it
 2. Navigate to the root directory of the StarDraft project
 3. Type `make` to use the included `Makefile` to compile StarDraft

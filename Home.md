@@ -1,3 +1,5 @@
+[Installation Instructions](Installation-Instructions)
+
 **Note**: Extract the included StarDraft_Maps.zip file inside the stardraft/bin directory
 
 Controls are still in the alpha phase

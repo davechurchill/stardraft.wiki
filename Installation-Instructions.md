@@ -12,10 +12,14 @@
 
 **Mac Instructions**
 
-I've literally never used a mac, so good luck
-1. https://www.sfml-dev.org/tutorials/2.5/start-osx.php
+I was told this worked but haven't tested it
 
-Note: Apparently C++ `<filesystem>` isn't yet supported in g++ on mac unless you do some magic. Please install a non-apple version of g++ with brew, or something?
+`brew install sfml
+make
+cd bin
+./stardraft`
+
+With clang11 compiler
 
 **Windows Instructions:**
 

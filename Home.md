@@ -24,7 +24,7 @@
     * Replace `$(SFML_DIR)\include' with `YOURSFMLDIR\include` and click OK
     * Under `Library Directories` on the right, select the dropdown menu and click 'edit'
     * Replace '$(SFML_DIR)\lib' with `YOURSFMLDIR\lib` and click OK
-8. You now need to tell Windows where to find the SFML .dll files by adding them to your 'Path' environment variable
+8. Add the SFML .dll file directory to your `Path` environment variable
     * Click Start Menu
     * Type `env` and click `Edit the environment variables for your account`
     * Click the `Path` Variable and click `Edit`

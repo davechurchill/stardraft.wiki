@@ -12,7 +12,7 @@
 **Mac Instructions**
 
 I've literally never used a mac, so good luck
-https://www.sfml-dev.org/tutorials/2.5/start-osx.php
+* https://www.sfml-dev.org/tutorials/2.5/start-osx.php
 
 **Windows Instructions:**
 

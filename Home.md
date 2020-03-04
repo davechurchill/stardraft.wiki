@@ -19,13 +19,13 @@ Windows Instructions:
 5. Navigate to the `visualstudio` folder inside the StarDraft folder
 6. Open the `StarDraft.sln` VS solution file in VS 2019
 7. Edit the `VC++ Directories` so it knows where SFML resides
-  * Right Click the `StarDraft` project in the VS Solution Explorer
-  * Choose Properties
-  * Select 'VC++ Directories' on the left
-  * Under `Include Directories` on the right, select the dropdown menu and click 'edit'
-  * Replace `$(SFML_DIR)\include' with `YOURSFMLDIR\include` and click OK
-  * Under 'Library Directories' on the right, select the dropdown menu and click 'edit'
-  * Replace '$(SFML_DIR)\lib' with `YOURSFMLDIR\lib` and click OK
+    * Right Click the `StarDraft` project in the VS Solution Explorer
+    * Choose Properties
+    * Select 'VC++ Directories' on the left
+    * Under `Include Directories` on the right, select the dropdown menu and click 'edit'
+    * Replace `$(SFML_DIR)\include' with `YOURSFMLDIR\include` and click OK
+    * Under 'Library Directories' on the right, select the dropdown menu and click 'edit'
+    * Replace '$(SFML_DIR)\lib' with `YOURSFMLDIR\lib` and click OK
 8. You now need to tell Windows where to find the SFML .dll files by adding them to your 'Path' environment variable
   * Click Start Menu
   * Type `env` and click `Edit the environment variables for your account`

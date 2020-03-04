@@ -1,5 +1,8 @@
 [Installation Instructions](Installation-Instructions)
+
 [Map File Syntax](Map-File-Syntax)
+
+[Code that converts BWAPI::Broodwar map to StarDraft map file](https://github.com/davechurchill/ualbertabot/blob/master/UAlbertaBot/Source/MapTools.cpp#L472)
 
 **Note**: Extract the included StarDraft_Maps.zip file inside the stardraft/bin directory
 

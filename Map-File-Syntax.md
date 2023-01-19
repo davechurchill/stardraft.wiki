@@ -24,4 +24,4 @@ The next `4*height` lines specify each walk-tile row of the map in ASCII, with t
 - WalkTile = 4x4 Pixel = Determines walkability map
 - BuildTile = 32x32 Pixel = Determines buildability map
 
-Build tiles are composed of `4x4` walk tiles, and if any walk tile within a build tile is not walkable, then the build tile is considered not walkable
+Build tiles are composed of `4x4` walk tiles, and if any walk tile within a build tile is not walkable, then the build tile is considered not walkable in the map syntax above

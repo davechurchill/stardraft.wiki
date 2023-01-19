@@ -19,4 +19,9 @@ The next `4*height` lines specify each walk-tile row of the map in ASCII, with t
 * `0` - tile is walkable
 * `1` - tile is not walkable
 
+# StarCraft Grid Granularity
+- Position = 1x1 Pixel = Determines unit positioning / bounding boxes
+- WalkTile = 4x4 Pixel = Determines walkability map
+- BuildTile = 32x32 Pixel = Determines buildability map
+
 Build tiles are composed of `4x4` walk tiles, and if any walk tile within a build tile is not walkable, then the build tile is considered not walkable
